@@ -111,6 +111,7 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Uberduck](https://uberduck.ai/)
 - [BeatBot](https://beatbot.fm/)
 - [DeepBeat](http://deepbeat.org/)
+- [Make Me Rap](https://makemerap.com/) - Free browser AI rap studio (16-step Web Audio beat maker, rap rhyme & syllable analyzer) plus optional 15s lip-synced photo rap music video generation.
 
 ---
 
