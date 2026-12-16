@@ -183,6 +183,7 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Ecrett Music](https://ecrettmusic.com/)
 - [LALAL.AI](https://www.lalal.ai/)
 - [Soundful](https://soundful.com/)
+- [Name in Tune](https://nameintune.com/)
 
 ---
 
