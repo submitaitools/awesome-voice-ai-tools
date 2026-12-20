@@ -147,6 +147,7 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Apple Siri](https://www.apple.com/siri/)
 - [Hound](https://www.soundhound.com/)
 - [Mycroft AI](https://mycroft.ai/)
+- [PTALK](https://en.ptalkai.com/) - AI voice hardware OEM/ODM platform and multilingual conversational smart devices (including the Yibobo 4G AI Pocket Translator and Wi-Fi PTALKALLRUN AI Photo Frame)
 
 ---
 
